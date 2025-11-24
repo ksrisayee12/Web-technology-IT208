@@ -1,0 +1,38 @@
+body {
+  font-family: Arial;
+  background: #f5f5f5;
+}
+
+.main {
+  color: darkgreen;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.intro {
+  color: navy;
+  font-size: 18px;
+  padding: 10px;
+  background: #e0f7fa;
+  margin: 20px;
+}
+
+.content {
+  color: maroon;
+  font-size: 16px;
+  padding: 10px;
+  background: #ffe0b2;
+  margin: 20px;
+}
+
+.btn1, .btn2 {
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  margin: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn1 { background: royalblue; }
+.btn2 { background: darkorange; }

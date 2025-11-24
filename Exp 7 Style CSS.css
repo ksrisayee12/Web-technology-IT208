@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.box-left {
+  width: 45%;
+  float: left;
+  background: #add8e6;
+  padding: 20px;
+  margin-right: 5%;
+}
+
+.box-right {
+  width: 45%;
+  float: right;
+  background: #f08080;
+  padding: 20px;
+}
+
+/* Clear floats */
+body::after {
+  content: "";
+  display: table;
+  clear: both;
+}
